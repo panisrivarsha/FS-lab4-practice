@@ -1,1 +1,1 @@
-resolved line combining main and feature-A
+commit 1 change
