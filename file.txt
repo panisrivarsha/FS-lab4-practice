@@ -1,1 +1,1 @@
-This is the final resolved content after merging User 1 and User 2 changes.
+line 1: modified by user 1 on branch-x and user 2 on branch-y
