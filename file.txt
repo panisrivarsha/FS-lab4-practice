@@ -1,1 +1,1 @@
-This is the original content.
+This is the final resolved content after merging User 1 and User 2 changes.
